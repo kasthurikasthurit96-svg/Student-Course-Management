@@ -25,13 +25,14 @@ To solve this problem, the Student Course Management and Learning Progress Track
 
 The following technologies will be used to develop this project.
 
-1. **HTML:** Used to create the structure of the website.
-2. **CSS:** Used to design and style the website.
-3. **JavaScript:** Used to add interactive features.
-4. **Python:** Used for backend development.
-5. **MySQL:** Used to store and manage student and course information.
-6. **Git:** Used for version control.
-7. **GitHub:** Used to store and manage project files.
+| Category | Technology |
+|---|---|
+| Frontend | HTML, CSS, JavaScript, React.js |
+| Backend | Node.js, Express.js |
+| Database | MySQL |
+| Version Control | Git and GitHub |
+| Development Tool | Visual Studio Code |
+| Deployment | Vercel |
 
 ## Key Objectives
 
